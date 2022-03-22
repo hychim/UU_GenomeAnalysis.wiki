@@ -1,14 +1,40 @@
-Welcome to the UU_GenomeAnalysis wiki!
+**Welcome to the UU_GenomeAnalysis wiki!**
+
+> [markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+`cd /home/workspace/genome_analysis`
+
+------
 
 # Introduction
 This project is inspired by the paper "blalalalal" and aims to reproduce the result in this paper.
 
+------
+
 # Method
-## De novo assembly
+This is method
+## de novo assembly
+This is de novo assembly.
 ### Pacbio
+This is Pacbio.
 ### Illumina
+This is Illumina
+
 ## Gene expression
+This is gene expression.
+
+------
 
 # Result
+This is result.
+
+
+------
 
 # Discussion
+This is discussion
+
+------
+
+# Appendix
+This is appendix
