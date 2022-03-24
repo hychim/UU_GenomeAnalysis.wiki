@@ -1,3 +1,8 @@
+overview
+which analyses are used 
+time frames
+data management
+
 # Project Planning
 
 ## Aims
