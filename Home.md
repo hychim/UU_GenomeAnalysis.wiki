@@ -2,7 +2,9 @@
 
 > [markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
-`cd /home/workspace/genome_analysis`
+> [Report sample 1](https://github.com/inesmborges/GenomeAnalysis/wiki/0.-Project-Plan)
+
+> [Report sample 2](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/1.-Overview#13-data)
 
 ------
 
