@@ -1,0 +1,9 @@
+0. [Project Plan]()
+1. [Introduction]()
+1. [Method]()
+   1. Genome assembly from short reads
+   1. Genome assembly from long reads
+   1. RNA seq
+1. [Result]()
+1. [Discussion]()
+1. [Appendix]()
