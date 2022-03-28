@@ -6,6 +6,8 @@
 
 > [Report sample 2](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/1.-Overview#13-data)
 
+> [Report sample 3](https://github.com/stenerlow/Genome-Analysis/wiki)
+
 ------
 
 # Introduction
