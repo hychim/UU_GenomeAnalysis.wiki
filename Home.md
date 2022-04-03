@@ -8,6 +8,8 @@
 
 > [Report sample 3](https://github.com/stenerlow/Genome-Analysis/wiki)
 
+https://github.com/Jiarong-L/Genome_Analysis/blob/master/code/02_Pilon.sh
+
 ------
 
 # Introduction
