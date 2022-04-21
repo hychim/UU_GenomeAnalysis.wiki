@@ -26,6 +26,9 @@ This is Pacbio.
 ### Illumina
 This is Illumina
 
+### Braker
+https://biohpc.cornell.edu/doc/genome_2020_exercise2.html
+
 ## Gene expression
 This is gene expression.
 
