@@ -1,4 +1,4 @@
-1. [Introduction]()
+1. [Home]()
 1. [Project Plan](https://github.com/hychim/UU_GenomeAnalysis/wiki/0.-Project-Planning)
 1. [Method](https://github.com/hychim/UU_GenomeAnalysis/wiki/2.-Method)
    1. Genome assembly from short reads(Illumina)
