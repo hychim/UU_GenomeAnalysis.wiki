@@ -1,15 +1,6 @@
 **Welcome to the UU_GenomeAnalysis wiki!**
 
 > [markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-
-> [Report sample 1](https://github.com/inesmborges/GenomeAnalysis/wiki/0.-Project-Plan)
-
-> [Report sample 2](https://github.com/Kkkzq/Genome-Analysis-paper2/wiki/1.-Overview#13-data)
-
-> [Report sample 3](https://github.com/stenerlow/Genome-Analysis/wiki)
-
-https://github.com/Jiarong-L/Genome_Analysis/blob/master/code/02_Pilon.sh
-
 ------
 
 # Introduction
