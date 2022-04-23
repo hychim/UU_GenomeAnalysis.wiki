@@ -1,4 +1,4 @@
-1. [Home]()
+1. [Home](https://github.com/hychim/UU_GenomeAnalysis/wiki)
 1. [Project Plan](https://github.com/hychim/UU_GenomeAnalysis/wiki/2.-Project-Planning)
 1. [Method](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method)
 1. [Result]()
