@@ -1,101 +1,30 @@
-# Introduction seminar(Guiding discussion questions)
-## Project Planning questions
-**What softwares would you use?**
-- answer
- 
-**In what order?**
-- answer
-
-**What is input and output data?**
-- answer
-
-**What happens in each step?**
-- answer
-  
-## General questions
-**Very briefly, what is the purpose of the study?**
-- answer
-
-**What would be the main steps you need to take?**
-- answer
-
-**Have you experience with git/github and Uppmax?**
-- answer
-
-**What are your thoughts about using github and Uppmax?**
-- answer
-
-**What would you need to find out before you can start?**
-- **How to use git/github**
-  - answer
-- **How to use Uppmax**
-  - answer
-- **What does your data look like**
-  - answer
-
-**How would you structure your project plan, what is needed for a good project plan in general?**
-- answer
-
-**What is metadata and where can you find it?**
-- answer
-
-**What are your expectations of your results vs the actual study?**
-- answer
-
-**Where can you find information about how to use a software etc.**
-- answer
-
-**What to do when you are stuck, what resources do you have?**
-- answer
-
-**How, when and where can you contact the teachers?**
-- answer
-
-## Paper specific questions(Paper 4)
-**Why is the Durian fruit of interest?**
-- answer
-
-**What sequencing technique was used to generate the reads?** 
-- answer
-
-**To what extent was the genome sequenced (what resolution)?**
-- answer
-
-**What does it mean that the genome is highly heterozygous and repetitive, why could that make genome assembly difficult?**
-- answer
-
-**What software was used to annotate the genome and what two strategies were used for gene prediction?**
-- answer
-
-**What Gene ontology terms were of interest for the predicted gene models? Why?**
-- answer
-
-**What are paleopolyploid events? Why are they interesting to study?**
-- answer
-
-**What genes were upregulated and how did they go about finding upregulated genes, what data do they start with etc.?**
-- answer
-
-**Why did they compare the transcriptome to other species?**
-- answer
-
-**What are the two major groups responsible for the aroma? Why are their functions interesting to study in Durian?**
-- answer
-
-**What were the main results and conclusions of this study?**
-- answer
-
-------
-
 # Practical information About Software
 ## Read quality control
 **What is the structure of a FASTQ file?**
+```
+@SEQ_ID
+GATTTGGGGTTCAAAGCAGTATCGATCAAATAGTAAATCCATTTGTTCAACTCACAGTTT
++
+!''*((((***+))%%%++)(%%%%).1***-+*''))**55CCF>>>>>>CCCCCCC65
+```
+- Here is a very simple example of a FASTQ file. A FASTQ file normally contains 4 lines for each sequence. 
+   - The first line begins with a @ sign and followed with the sequence description.
+   - The second line is the raw nucleotide sequence.
+   - The third line normally is only a + sign and sometimes is followed with sequence description.
+   - The forth line encodes the quality value(in ASCII format) for the sequence for each nucleotide. 
 
 **How is the quality of the data stored in the FASTQ files? How are paired reads identified?**
+- The FASTQ files quality is encoded with ASCII instead of actual quality numbers.
+- The paired reads can be identified in the first line in the FASTQ file. In our case, if it is ended with .1, that's means it is forward read and if it is .2 that means it is reverse reads. For example, SRR6040095.60157860.1 is a forward reads and its reverse reads should be SRR6040095.60157860.2 (same headers in the same order in the another FASTQ file).
 
 **How is the quality of your data?**
+- Based on the result in FastQC, we can see that the quality of the data is not good.
+- We can also view the quality directly where the quality are mostly captial letter instead of symbol which is also good.
+- However, in most sequence, the quality in two ends are low.
 
 **What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?**
+- blalalalalal, low quality in 2 ends due to the Illumina machine?
+- We can solve that by trimming which can trimmed low quality sequence and adapter off.
 
 ## Reads preprocessing
 **How many reads have been discarded after trimming?**
@@ -103,11 +32,19 @@
 **How can this affect your future analyses and results?**
 
 **How is the quality of your data after trimming?**
+- The average quality is higher now.
 
 **What do the LEADING, TRAILING and SLIDINGWINDOW options do?**
+- LEADING:3          -> remove bases with quality below 3 started from 5’ end
+- TRAILING:3         -> remove bases with quality below 3 started from 3’ end 
+- SLIDINGWINDOW:4:15 -> set the size of sliding window to 4, and cutoff when average quality below 15
+- MINLEN:36          -> discards reads that are shorter than 36bp after cutoff
+
 
 ## Genome and Metagenome Assembly
 **What information can you get from the plots and reports given by the assembler (if you get any)?**
+- We don't get any plots or reports from the assembler in this project.
+- But if we can get that, it can show
 
 **What intermediate steps generate informative output about the assembly?**
 
