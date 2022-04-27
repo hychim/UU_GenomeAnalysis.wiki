@@ -1,4 +1,6 @@
 # Practical information About Software
+I skip the **Binning**, **Binning Evaluation**, **Homology Search**, **Phylogenetic placement** and some questions that are not related to this project.
+
 ## Read quality control
 **What is the structure of a FASTQ file?**
 ```
@@ -28,11 +30,14 @@ GATTTGGGGTTCAAAGCAGTATCGATCAAATAGTAAATCCATTTGTTCAACTCACAGTTT
 
 ## Reads preprocessing
 **How many reads have been discarded after trimming?**
+- *Input Read Pairs: 1494547 Both Surviving: 1493963 (99.96%) Forward Only Surviving: 77 (0.01%) Reverse Only Surviving: 496 (0.03%) Dropped: 11 (0.00%)* -> LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
+- *Input Read Pairs: 1494547 Both Surviving: 1430486 (95.71%) Forward Only Surviving: 18555 (1.24%) Reverse Only Surviving: 38677 (2.59%) Dropped: 6829 (0.46%)* ->LEADING:3 TRAILING:3 SLIDINGWINDOW:4:20 MINLEN:50
 
 **How can this affect your future analyses and results?**
+- Higher quality of reads can form higher quality genome assembly.
 
 **How is the quality of your data after trimming?**
-- The average quality is higher now.
+- The average quality is higher now. Reads that have low quality have been trimmed.
 
 **What do the LEADING, TRAILING and SLIDINGWINDOW options do?**
 - LEADING:3          -> remove bases with quality below 3 started from 5’ end
@@ -43,15 +48,21 @@ GATTTGGGGTTCAAAGCAGTATCGATCAAATAGTAAATCCATTTGTTCAACTCACAGTTT
 
 ## Genome and Metagenome Assembly
 **What information can you get from the plots and reports given by the assembler (if you get any)?**
-- We don't get any plots or reports from the assembler in this project.
-- But if we can get that, it can show
+- According to CANU’s documentation, it will report the histogram of read lengths, the histogram or k-mer in the raw and corrected reads, the summary of corrected data, summary of overlaps, and the summary of contig lengths.
 
 **What intermediate steps generate informative output about the assembly?**
+- There are 3 phases: correction, trimming and assembly. In correction and trimming phase, reads quality improved, can see report or histogram of reads and mers of each step. The assembly phase will order the reads into contigs, generate consensus sequences and create graphs of alternate paths, also provide reports and histograms.
 
 **How many contigs do you expect? How many do you obtain?**
+- Found, in version 2, after consensus generation:
+   - contigs:      651 sequences, total length 30837992 bp (including 35 repeats of total length 562509 bp).
+   - bubbles:      85 sequences, total length 1707103 bp.
+   - unassembled:  6574 sequences, total length 43122408 bp.
+- I get 651 contigs but in the NCBI scaffold 11 result, there is only one contigs. (I don't know why they can get only one contigs)
 
 **What is the difference between a ‘contig’ and a ‘unitig’?**
-
+- contig -> A maximal set of reads in a layout which in aggregate cover a contiguous interval.
+- unitig -> A uniquely assembleable subset of overlapping fragments. A unitig is an assembly of fragments for which there are no competing choices in terms of internal overlaps. This means that a unitig is either a correctly assembled portion of a contig or it is an overcompressed assembly of several high-fidelity copies of a repeat
 
 **What is the difference between a ‘contig’ and a ‘scaffold’? What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?**
 
@@ -66,27 +77,6 @@ GATTTGGGGTTCAAAGCAGTATCGATCAAATAGTAAATCCATTTGTTCAACTCACAGTTT
 **How does your assembly compare with the reference assembly? What can have caused the differences?**
 **Why do you think your assembly is better/worse than the public one?**
 
-**When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes. Is this expected? Does that mean your assembly is bad? Why?**
-
-## Binning
-**Metabat uses information about the contig coverage and tetranucleotide frequency to classify contigs into bins. What are they? Why are they suitable features to use?**
-
-**Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins.**
-
-**Do the numbers add up? Is this expected? What does it mean?**
-
-## Binning evaluation
-**How does CheckM estimate completeness of your genomes? And the contamination values? Do you think this reflects the actual completeness and contamination of your genomes?**
-- answer
-
-**What is the difference between the estimates of “contamination” and “heterogeneity”?**
-- answer
-
-**How precise are the taxonomic ID’s you initially got?**
-- answer
-
-**Is it useful to have a rough ID of your assembled genome? Why?**
-- answer
 
 ## Annotation
 **What types of features are detected by the software? Which ones are more reliable a priori?**
@@ -105,29 +95,6 @@ GATTTGGGGTTCAAAGCAGTATCGATCAAATAGTAAATCCATTTGTTCAACTCACAGTTT
 - answer
 
 **How comparable are the results obtained from two different structural annotation softwares?**
-- answer
-
-## Homology search
-**How relevant is the output format that you choose?**
-- answer
-
-**How do the resulting hits vary when you change the minimum e-value?**
-- answer
-
-**How is the alignment score calculated?**
-- answer
-
-**How important is the number of threads when you blast against a database, or against a particular sequence?**
-- answer
-
-## Phylogenetic placement
-**How precise are the taxonomic ID’s you got?**
-- answer
-
-**How could you improve them?**
-- answer
-
-**What are the implications of erroneous IDs to the analyses?**
 - answer
 
 ## Mapping
