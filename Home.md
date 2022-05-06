@@ -1,40 +1,6 @@
-**Welcome to the UU_GenomeAnalysis wiki!**
-
 > [markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-------
 
-# Introduction
-This project is inspired by the paper "blalalalal" and aims to reproduce the result in this paper.
+# **Welcome to the UU_GenomeAnalysis wiki!**
 
-------
-
-# Method
-This is method
-## de novo assembly
-This is de novo assembly.
-### Pacbio
-This is Pacbio.
-### Illumina
-This is Illumina
-
-### Braker
-https://biohpc.cornell.edu/doc/genome_2020_exercise2.html
-
-## Gene expression
-This is gene expression.
-
-------
-
-# Result
-This is result.
-
-
-------
-
-# Discussion
-This is discussion
-
-------
-
-# Appendix
-This is appendix
+### Aims:
+This project is inspired by paper 4 ,"The draft genome of tropical fruit durian (Durio zibethinus)". Similar processes in the paper would be followed using the same tools or tools with same function. Due to time and resources constraint, only subset of the paper's data would be used in this project. Throughout the process of reproducing their result, we can get more familiar with different common bioinformatics tools and have deeper understanding of different methods used in these tools. We would also try to re-evaluate their biological conclusions and adapt the analyses to our own interests. This project is also a good chance for us to gain experience having our own projects and troubleshooting the struggle of real bioinformatics.
