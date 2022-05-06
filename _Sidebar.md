@@ -3,4 +3,4 @@
 1. [Method](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method)
 1. [Result]()
 1. [Discussion]()
-1. [Appendix]()
+1. [Seminar question]()
