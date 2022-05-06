@@ -2,5 +2,5 @@
 1. [Project Plan](https://github.com/hychim/UU_GenomeAnalysis/wiki/2.-Project-Planning)
 1. [Method](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method)
 1. [Result](https://github.com/hychim/UU_GenomeAnalysis/wiki/4.-Result)
-1. [Discussion]()
-1. [Seminar question]()
+1. [Discussion](https://github.com/hychim/UU_GenomeAnalysis/wiki/5.-Discussion)
+1. [Seminar question](https://github.com/hychim/UU_GenomeAnalysis/wiki/6.-Seminar-question)
