@@ -7,7 +7,7 @@ This project is inspired by paper 4 ,"The draft genome of tropical fruit durian 
 
 ### Basic Analysis and Extra analysis
 **Basic analyses**
-| Name                                      | Done | Tool                | link |
+| Name                                      | Done | Tool                | Method link |
 | ----------------------------------------- |:----:| ------------------- | ---- |
 | Reads preprocessing:trimming              | ✔    | Trimmomatic         | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#reads-trimming)|
 | Reads preprocessing:quality check         | ✔    | FastQC              | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#fastqc)|
@@ -18,12 +18,12 @@ This project is inspired by paper 4 ,"The draft genome of tropical fruit durian 
 | Differential expression analyses          | ✔    | HTSeq+DESeq2        | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#differential-expression-analyses)|
 
 **Extra analyses**
-| Name                                                | Done | Tool              | link |
+| Name                                                | Done | Tool              | Method link |
 | --------------------------------------------------- |:----:| ----------------- | ---- |
-| Assembly with different parameters                  | ✔    | Canu              ||
-| Assembly with different methods                     | ✔    | SOAPdenovo+SPAeds ||
-| Assembly evaluation with more than one method       | ✔    | MUMMERplot        ||
-| Deeper analyses of differential expression analyses | ✔    | DESeq2+BLAST      ||
-| Transcriptome assembly                              | ✔    | Trinity           ||
+| Assembly with different parameters                  | ✔    | Canu              | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#assembly-with-different-parameters)|
+| Assembly with different methods                     | ✔    | SOAPdenovo+SPAeds | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#assembly-with-different-methods)|
+| Assembly evaluation with more than one method       | ✔    | MUMMERplot        | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#assembly-evaluation-with-more-than-one-method) |
+| Deeper analyses of differential expression analyses | ✔    | DESeq2+BLAST      | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#deeper-analyses-of-differential-expression-analyses) |
+| Transcriptome assembly                              | ✔    | Trinity           | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#transcriptome-assembly) |
 
 
