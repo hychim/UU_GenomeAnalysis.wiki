@@ -9,13 +9,13 @@ This project is inspired by paper 4 ,"The draft genome of tropical fruit durian 
 **Basic analyses**
 | Name                                      | Done | Tool                | link |
 | ----------------------------------------- |:----:| ------------------- | ---- |
-| Reads preprocessing:trimming              | ✔    | Trimmomatic         ||
-| Reads preprocessing:quality check         | ✔    | FastQC              ||
-| Genome assembly of PacBio reads           | ✔    | Canu                ||
-| Correct the assembly with Illumina reads  | ✔    | BWA                 ||
-| Assembly quality assessment               | ✔    | QUAST               ||
-| Structural and functional annotation      | ✔    | BRAKER+eggNOGmapper ||
-| Differential expression analyses          | ✔    | HTSeq+DESeq2        ||
+| Reads preprocessing:trimming              | ✔    | Trimmomatic         | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#reads-trimming)|
+| Reads preprocessing:quality check         | ✔    | FastQC              | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#fastqc)|
+| Genome assembly of PacBio reads           | ✔    | Canu                | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#long-reads-assembly)|
+| Correct the assembly with Illumina reads  | ✔    | BWA                 | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#short-reads-alignment)|
+| Assembly quality assessment               | ✔    | QUAST               | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#genome-evaluation)|
+| Structural and functional annotation      | ✔    | BRAKER+eggNOGmapper | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#annotation)|
+| Differential expression analyses          | ✔    | HTSeq+DESeq2        | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#differential-expression-analyses)|
 
 **Extra analyses**
 | Name                                                | Done | Tool              | link |
