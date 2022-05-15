@@ -26,4 +26,5 @@ This project is inspired by paper 4 ,"The draft genome of tropical fruit durian 
 | Deeper analyses of differential expression analyses | ✔    | DESeq2+BLAST      | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#deeper-analyses-of-differential-expression-analyses) |
 | Transcriptome assembly                              | ✔    | Trinity           | [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/3.-Method#transcriptome-assembly) |
 
-
+### Manual Question
+Please refer to this [link](https://github.com/hychim/UU_GenomeAnalysis/wiki/6.-Manual-question).
